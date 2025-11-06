@@ -1,0 +1,25 @@
+Visualization Manager:
+  Fixed Frame: camera_frame
+
+Displays:
+  - Name: Raw Image
+    Class: rviz2/Image
+    Enabled: true
+    Topic: /camera/image_raw
+    Transport Hint: raw
+
+  - Name: Annotated Image
+    Class: rviz2/Image
+    Enabled: true
+    Topic: /yolo_pose/image
+    Transport Hint: raw
+
+  - Name: Track Markers
+    Class: rviz_default_plugins/MarkerArray
+    Enabled: true
+    Topic: /yolo_pose_markers
+
+  - Name: Keypoints
+    Class: rviz_default_plugins/PoseArray
+    Enabled: true
+    Topic: /body

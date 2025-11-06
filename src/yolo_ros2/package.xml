@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+<package format="3">
+  <name>yolo_ros2</name>
+  <version>0.0.0</version>
+  <description>YOLOv8 + DeepSort ROS2 integration</description>
+  <maintainer email="keisoku@todo.todo">keisoku</maintainer>
+  <license>Apache-2.0</license>
+
+  <!-- ament_python パッケージ -->
+  <buildtool_depend>ament_python</buildtool_depend>
+
+  <!-- 実行時依存 -->
+  <exec_depend>rclpy</exec_depend>
+  <exec_depend>sensor_msgs</exec_depend>
+  <exec_depend>geometry_msgs</exec_depend>
+  <exec_depend>visualization_msgs</exec_depend>
+  <exec_depend>cv_bridge</exec_depend>
+  <exec_depend>python3-opencv</exec_depend>
+  <exec_depend>ultralytics</exec_depend>
+  <exec_depend>torch</exec_depend>
+  <exec_depend>deep_sort_realtime</exec_depend>
+  <exec_depend>pyrealsense2</exec_depend>
+  <exec_depend>message_filters</exec_depend>
+
+  <export>
+    <build_type>ament_python</build_type>
+  </export>
+</package>

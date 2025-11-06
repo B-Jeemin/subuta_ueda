@@ -1,0 +1,8 @@
+# BoxMOT create_tracker() が読む YAML は
+# { param_name: { default: 値 } } 形式の辞書で書くこと
+device:
+  default: "cuda"        # CUDAが無ければ "cpu"
+half:
+  default: false
+reid_weights:
+  default: "osnet_x0_25_msmt17.pt"  # 自動DL対象。手元の.pth/.ptに変えてもOK
